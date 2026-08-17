@@ -14,6 +14,10 @@ Frontend/.next/
 Frontend/out/
 Frontend/.env
 Frontend/.env*.local
+Frontend/*.tsbuildinfo
+
+# Windows download metadata
+*:Zone.Identifier
 
 # Stale path after rename (safe to delete locally)
 web/
