@@ -1,0 +1,24 @@
+# API
+Backend/[Bb]in/
+Backend/[Oo]bj/
+Backend/.env
+Backend/wwwroot/uploads/*
+!Backend/wwwroot/uploads/.gitkeep
+Backend/.vs/
+Backend/*.user
+Backend/node_modules/
+
+# Frontend
+Frontend/node_modules/
+Frontend/.next/
+Frontend/out/
+Frontend/.env
+Frontend/.env*.local
+
+# Stale path after rename (safe to delete locally)
+web/
+
+# OS / IDE
+.DS_Store
+.idea/
+.vs/

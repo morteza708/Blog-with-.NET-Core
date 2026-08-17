@@ -1,0 +1,17 @@
+bin/
+obj/
+.git/
+.vs/
+.vscode/
+**/bin/
+**/obj/
+node_modules/
+*.user
+*.md
+Dockerfile
+docker-compose.yml
+docker-compose.*.yml
+.env
+.env.example
+Blog.Api.Tests/
+.github/

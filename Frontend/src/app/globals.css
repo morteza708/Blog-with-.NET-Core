@@ -1,0 +1,149 @@
+@font-face {
+  font-family: "IRANYekanX";
+  src: url("/fonts/IRANYekanXVF.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ink: #18120e;
+  --surface: #241c17;
+  --elevated: #312620;
+  --paper: #f6eee2;
+  --gold: #e4b15a;
+  --mute: #b9a894;
+}
+
+html {
+  background: var(--ink);
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-daftar), "IRANYekanX", var(--font-vazir), Tahoma, sans-serif;
+  min-height: 100vh;
+  background:
+    radial-gradient(900px 480px at 90% -10%, rgba(217, 118, 87, 0.18), transparent 55%),
+    radial-gradient(720px 420px at -10% 8%, rgba(228, 177, 90, 0.16), transparent 50%),
+    radial-gradient(600px 300px at 50% 100%, rgba(228, 177, 90, 0.06), transparent 60%),
+    var(--ink);
+  color: var(--paper);
+}
+
+::selection {
+  background: rgba(228, 177, 90, 0.4);
+  color: var(--ink);
+}
+
+input,
+textarea,
+button,
+select {
+  font: inherit;
+}
+
+.markdown > * + * {
+  margin-top: 1em;
+}
+
+.markdown h1,
+.markdown h2,
+.markdown h3 {
+  font-weight: 700;
+  color: var(--paper);
+  line-height: 1.5;
+}
+
+.markdown h1 {
+  font-size: 1.6em;
+}
+
+.markdown h2 {
+  font-size: 1.35em;
+  margin-top: 1.6em;
+}
+
+.markdown h3 {
+  font-size: 1.15em;
+  margin-top: 1.4em;
+}
+
+.markdown a {
+  color: var(--gold);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.markdown ul {
+  list-style: disc;
+  padding-inline-start: 1.4em;
+}
+
+.markdown ol {
+  list-style: decimal;
+  padding-inline-start: 1.4em;
+}
+
+.markdown li + li {
+  margin-top: 0.35em;
+}
+
+.markdown blockquote {
+  border-inline-start: 3px solid var(--gold);
+  color: var(--mute);
+  padding-inline-start: 1em;
+}
+
+.markdown hr {
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+.markdown img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 1rem;
+  background: var(--ink);
+}
+
+.markdown table {
+  width: 100%;
+  overflow-x: auto;
+  display: block;
+  border-collapse: collapse;
+  font-size: 0.95em;
+}
+
+.markdown th,
+.markdown td {
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 0.45em 0.7em;
+  text-align: start;
+}
+
+.markdown pre {
+  overflow-x: auto;
+  border-radius: 1rem;
+  background: var(--ink);
+  padding: 1rem;
+}
+
+.markdown code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.88em;
+  border-radius: 0.35em;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 0.1em 0.35em;
+}
+
+.markdown pre code {
+  background: none;
+  padding: 0;
+}
